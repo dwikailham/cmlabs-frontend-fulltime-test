@@ -1,36 +1,86 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🍽️ Meal Discovery Application
 
-## Getting Started
+A premium, modern, and highly responsive web application designed for exploring culinary delights. Built with **Next.js 15**, this application provides a seamless experience for discovering ingredients, browsing recipes, and mastering cooking techniques through a curated integration with **TheMealDB API**.
 
-First, run the development server:
+## 🌐 Live Demo
+You can view the live application here: [https://cmlabs-frontend-fulltime-test-ten.vercel.app/](https://cmlabs-frontend-fulltime-test-ten.vercel.app/)
 
+ ---
+
+## 🚀 Key Features
+
+- **🔍 Real-time Search**: Instant client-side filtering for hundreds of ingredients on the home page.
+- **🖼️ Premium Visuals**: high-quality thumbnails for ingredients and meals with dynamic hover animations.
+- **📱 Responsive Design**: Fully optimized grid system that flows gracefully from single-column mobile views to multi-column desktop layouts.
+- **📖 Article-Style Instructions**: Cooking steps are intelligently parsed and formatted into clear, readable paragraphs with premium spacing.
+- **🎥 Tutorial Integration**: Responsive YouTube video embeds for every recipe.
+- **🧩 Atomic Design**: Built with a modular component architecture (Atoms, Molecules, Organisms).
+- **⚡ Performance First**: Implements **Skeleton Loaders** for all data-fetching states and optimized font delivery.
+
+---
+
+## 🛠️ Technology Stack
+
+| Category | Technology |
+| :--- | :--- |
+| **Framework** | [Next.js 15+](https://nextjs.org/) (App Router) |
+| **Language** | [TypeScript](https://www.typescriptlang.org/) |
+| **Styling** | [Tailwind CSS v4](https://tailwindcss.com/) |
+| **State Management** | [TanStack React Query v5](https://tanstack.com/query/latest) |
+| **HTTP Client** | [Axios](https://axios-http.com/) |
+| **Icons** | [Lucide React](https://lucide.dev/) |
+| **Typography** | [Google Fonts](https://fonts.google.com/) (Outfit & Inter) |
+| **Animations** | Native CSS Transitions & Hover Effects |
+
+---
+
+## 📥 Installation & Running
+
+Follow these steps to get the project up and running on your local machine:
+
+### 1. Clone the repository
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/dwikailham/cmlabs-frontend-fulltime-test.git
+cd cmlabs-frontend-fulltime-test
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Install dependencies
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 3. Run the development server
+```bash
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 4. View the application
+Open [http://localhost:3000](http://localhost:3000) in your browser to start exploring.
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 📂 Project Structure
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `src/app/`: Next.js App Router pages and global styles.
+- `src/components/`: Atomic Design components (Atoms, Molecules, Organisms).
+- `src/services/api.ts`: Centralized API service layer using Axios.
+- `src/hooks/`: Custom React Query hooks for data fetching.
+- `src/types/`: Centralized TypeScript interface definitions.
+- `src/utils/`: Helper functions for data transformation (e.g., parsing instructions).
+- `src/lib/`: Library configurations (Axios instances, Tailwind utilities).
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 🎨 Design Principles
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+This project adheres to a **Minimalist Premium** aesthetic:
+- **Whitespaces**: Generous padding and margins to ensure content "breathes".
+- **Glassmorphism**: Subtle backdrop blurs and translucent borders for overlays.
+- **Typography**: **Outfit** for elegant display headings and **Inter** for highly readable body text.
+- **Color Palette**: Off-white backgrounds (`#F9FAFB`), deep gray text (`#111827`), and vibrant orange accents (`#F97316`).
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 📜 License
+
+This project is open-source and available for educational purposes.
