@@ -17,7 +17,7 @@ export default function Home() {
     ing.strIngredient.toLowerCase().includes(search.toLowerCase())
   );
 
-  const getIngredientThumb = (name: string) => 
+  const getIngredientThumb = (name: string) =>
     `https://www.themealdb.com/images/ingredients/${encodeURIComponent(name)}.png`;
 
   return (
@@ -56,7 +56,7 @@ export default function Home() {
             ))
           ) : filteredIngredients && filteredIngredients.length > 0 ? (
             filteredIngredients.map((ing) => (
-              <Link 
+              <Link
                 key={ing.idIngredient}
                 href={`/ingredient/${encodeURIComponent(ing.strIngredient)}`}
                 className="group flex flex-col p-6 bg-white rounded-2xl shadow-premium transition-all duration-300 hover:-translate-y-2 hover:shadow-premium-hover border-2 border-transparent hover:border-primary/10"
@@ -72,7 +72,7 @@ export default function Home() {
                       sizes="64px"
                     />
                   </div>
-                  
+
                   <div className="flex-1 min-w-0">
                     <h3 className="font-bold text-lg text-foreground group-hover:text-primary transition-colors truncate">
                       {ing.strIngredient}

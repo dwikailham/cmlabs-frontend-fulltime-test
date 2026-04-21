@@ -1,3 +1,4 @@
+import { ChevronRight } from "lucide-react";
 import Image from "next/image";
 import { MealSummary } from "@/types";
 import { Badge } from "@/components/atoms/Badge";
@@ -42,33 +43,13 @@ export function MealCard({ meal, category, className }: MealCardProps) {
         <h3 className="line-clamp-1 text-lg font-bold text-foreground transition-all duration-300 group-hover:text-primary">
           {meal.strMeal}
         </h3>
-        
+
         <div className="mt-2 flex items-center gap-1 text-primary/60 group-hover:text-primary transition-all duration-300">
           <span className="text-[10px] font-bold uppercase tracking-[0.2em]">
             View Recipe
           </span>
           <div className="transform transition-transform duration-300 group-hover:translate-x-1">
-             <Image 
-                src="/next.svg" // Placeholder link or just an SVG, but wait, I can use an Icon
-                alt=""
-                width={0} height={0} // This is not ideal, I'll use a Lucide icon
-                className="hidden"
-             />
-             {/* Using a simple inline path for a chevron-right if I don't want to mess with imports, 
-                 but better to just use a Lucide icon if I can. 
-                 I'll add ChevronRight to the imports below. */}
-             <svg 
-              xmlns="http://www.w3.org/2000/svg" 
-              width="14" height="14" 
-              viewBox="0 0 24 24" 
-              fill="none" 
-              stroke="currentColor" 
-              strokeWidth="3" 
-              strokeLinecap="round" 
-              strokeLinejoin="round"
-             >
-              <path d="m9 18 6-6-6-6"/>
-             </svg>
+            <ChevronRight size={14} strokeWidth={3} />
           </div>
         </div>
       </div>
